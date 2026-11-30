@@ -1,12 +1,12 @@
 {
-  "version": "0.30.0",
+  "version": "0.30.1",
   "description": "Build, deploy and operate Talaria apps.",
   "homepage": "https://github.com/BAAX-Business-Development/Talaria",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/BAAX-Business-Development/homebrew-talaria/releases/download/v0.30.0/talaria-x86_64-pc-windows-msvc.exe#/talaria.exe",
-      "hash": "6f6b8849754c48738b014bf695dc1aecf85e7cd06dc3550e1b5eb6255d01c6fc"
+      "url": "https://github.com/BAAX-Business-Development/homebrew-talaria/releases/download/v0.30.1/talaria-x86_64-pc-windows-msvc.exe#/talaria.exe",
+      "hash": "ac69ee3c937c724fc33c2ac9a2cfb5821499188aa2280e6ceeee7e80ed9cfdc2"
     }
   },
   "bin": "talaria.exe"
